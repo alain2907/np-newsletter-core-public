@@ -9,7 +9,7 @@
   "author": "newpod",
   "author_homepage": "https://gastronoom.fr",
   "homepage": "https://github.com/alain2907/np-newsletter-core-public",
-  "last_updated": "2026-06-03 00:00:00",
+  "last_updated": "2026-06-04 08:01:27 UTC",
   "sections": {
     "description": "Newsletter mutualisée Brevo cross-sites (opt-in REST + 4 form variants + drip workflow). Brique réseau newpod.",
     "changelog": "<h4>0.2.1</h4><ul><li>PUC auto-update Yahnis Elsts v5.7 wired (cohérence fleet). Aucun changement fonctionnel.</li></ul><h4>0.2.0</h4><ul><li>3 fixes backlog bascule Principal (auto_inject toggle + filter footer dédié + ignored_fields POST /config).</li></ul>",
